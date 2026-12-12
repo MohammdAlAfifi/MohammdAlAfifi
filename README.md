@@ -1,8 +1,10 @@
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:2f81f7&height=180&section=header&text=Mohammed%20Alafifi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Mohammed Alafifi" />
+</div>
 
-# Hi, I'm Mohammed Alafifi 👋
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Learning+Front-End+Development;Building+Full-Stack+Projects" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&duration=2800&color=2F81F7&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Learning+Front-End+Development;Building+Full-Stack+Projects" alt="Typing SVG" />
 
 Fourth-year Computer Engineering student at the Islamic University of Gaza 🇵🇸
 
@@ -47,4 +49,9 @@ An Arabic RTL web application for recording home and water-pumping electricity r
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=MohammdAlAfifi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</div>
+
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2f81f7,50:1f6feb,100:0d1117&height=120&section=footer&animation=fadeIn" alt="" />
 </div>
