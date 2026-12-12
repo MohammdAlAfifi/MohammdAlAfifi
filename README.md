@@ -1,1 +1,50 @@
-# MohammedAlAfifi
+<div align="center">
+
+# Hi, I'm Mohammed Alafifi 👋
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Learning+Front-End+Development;Building+Full-Stack+Projects" alt="Typing SVG" />
+
+Fourth-year Computer Engineering student at the Islamic University of Gaza 🇵🇸
+
+طالب هندسة حاسوب في الجامعة الإسلامية بغزة، مهتم بتطوير الويب وبناء مشاريع عملية
+
+</div>
+
+## About me
+
+- 🎓 Fourth-year Computer Engineering student at the Islamic University of Gaza
+- 🌱 Currently learning front-end web development
+- 🛠️ I build practical full-stack projects that solve real problems
+- 💬 Ask me about Java, Python, SQL, and web development
+
+## Skills
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,js,ts,html,css,react,nextjs,postgres,supabase,git,github&theme=dark" alt="Skills" />
+</div>
+
+## Featured projects
+
+### 🛡️ CyberAwareGaza
+
+A bilingual cybersecurity awareness and risk-evaluation platform for academic institutions in Gaza, built with Next.js, TypeScript, and PostgreSQL.
+
+**Live site:** https://cyberawaregaza.vercel.app  
+**Repository:** https://github.com/MohammdAlAfifi/CyberAwareGaza
+
+### ⚡ Electricity Usage Management
+
+An Arabic RTL web application for recording home and water-pumping electricity readings, organizing them by week, and producing consumption summaries and Excel exports.
+
+**Live site:** https://alafifi.vercel.app
+
+## GitHub stats
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MohammdAlAfifi&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammdAlAfifi&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=MohammdAlAfifi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</div>
