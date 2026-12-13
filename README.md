@@ -21,7 +21,7 @@ Fourth-year Computer Engineering student at the Islamic University of Gaza 🇵�
 
 ## 🌐 Portfolio
 
-Visit my personal portfolio: https://muse.ai/s/portfolio-website-bxo6xl2xgfxcxsxwx0/IchQgbNwvCYVYQ9N7LCpfUARwRTEiFXwqt42g8v7ecY
+Visit my personal portfolio: https://mohammdalafifi.github.io/Portfolio/
 
 ## Skills
 
