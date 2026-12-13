@@ -15,9 +15,13 @@ Fourth-year Computer Engineering student at the Islamic University of Gaza 🇵�
 ## About me
 
 - 🎓 Fourth-year Computer Engineering student at the Islamic University of Gaza
-- 🌱 Currently learning front-end web development
+- 🌱 Currently practicing front-end development and continuously learning with every new project
 - 🛠️ I build practical full-stack projects that solve real problems
 - 💬 Ask me about Java, Python, SQL, and web development
+
+## 🌐 Portfolio
+
+Visit my personal portfolio: https://muse.ai/s/portfolio-website-bxo6xl2xgfxcxsxwx0/IchQgbNwvCYVYQ9N7LCpfUARwRTEiFXwqt42g8v7ecY
 
 ## Skills
 
