@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&duration=2800&color=2F81F7&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Learning+Front-End+Development;Building+Full-Stack+Projects" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&duration=2800&color=2F81F7&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Learning+Front-End+Development;Learning+JavaScript+and+Frameworks" alt="Typing SVG" />
 
 Fourth-year Computer Engineering student at the Islamic University of Gaza 🇵🇸
 
@@ -15,13 +15,15 @@ Fourth-year Computer Engineering student at the Islamic University of Gaza 🇵�
 ## About me
 
 - 🎓 Fourth-year Computer Engineering student at the Islamic University of Gaza
-- 🌱 Currently practicing front-end development and continuously learning with every new project
-- 🛠️ I build practical full-stack projects that solve real problems
+- 🌱 Still learning JavaScript and frameworks such as React and Next.js, practicing with every new project
+- 🛠️ My projects were built with assistance while learning, as practical ways to apply what I study
 - 💬 Ask me about Java, Python, SQL, and web development
 
 ## 🌐 Portfolio
 
 Visit my personal portfolio: https://mohammdalafifi.github.io/Portfolio/
+
+LinkedIn: https://www.linkedin.com/in/mohammed-a-alafifi/
 
 ## Skills
 
@@ -42,7 +44,7 @@ A bilingual cybersecurity awareness and risk-evaluation platform for academic in
 
 An Arabic RTL web application for recording home and water-pumping electricity readings, organizing them by week, and producing consumption summaries and Excel exports.
 
-**Live site:** https://alafifi.vercel.app
+**Private/internal system — live link not publicly shared.**
 
 ## GitHub stats
 
